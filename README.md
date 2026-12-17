@@ -36,16 +36,16 @@
       Turns natural-language requests into JSON function calls. A finite-state machine built from the schema filters the LLM's logits at every step, so <b>100% of outputs are valid JSON</b>. ~86% test coverage.
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><img src="assets/titles/Learn2Slither.svg" alt="🐍 Learn2Slither" height="34"/></h3>
-      <p align="center"><i>Reinforcement learning agent (Q-learning)</i></p>
-      <p align="center"><a href="https://github.com/cjsauvain/Learn2Slither"><img src="https://raw.githubusercontent.com/cjsauvain/Learn2Slither/main/gif/Learn2Slither.gif" alt="Learn2Slither agent playing" height="200"/></a></p>
-      A snake that learns to play with Q-learning, using only a 4-direction view from its head. Trained models can be exported and reloaded. <b>Best snake length: 58 on a 10×10 board.</b>
+      <h3 align="center"><img src="assets/titles/leaffliction.svg" alt="🌿 Leaffliction" height="34"/></h3>
+      <p align="center"><i>Computer vision · CNN in PyTorch · pair project</i></p>
+      <p align="center"><a href="https://github.com/C18H24O2/leaffliction"><img src="https://raw.githubusercontent.com/C18H24O2/leaffliction/main/docs/demo.gif" alt="Leaffliction demo" height="200"/></a></p>
+      Finds the disease of an apple or grape leaf from a photo. OpenCV and PlantCV separate the leaf from the background and map the diseased areas, then a CNN classifies the leaf. A photo and its augmented copies are never split between training and validation. <b>99.7% accuracy on photos never seen in training.</b>
     </td>
   </tr>
   <tr></tr> <!-- empty row: keeps every visible row odd, so GitHub does not shade it -->
   <tr>
     <td width="50%" align="center"><code>Python</code> <code>Qwen3-0.6B</code> <code>Pydantic</code> <code>pytest</code> <code>mypy</code> <code>uv</code></td>
-    <td width="50%" align="center"><code>Python</code> <code>Q-learning</code> <code>pygame</code> <code>uv</code></td>
+    <td width="50%" align="center"><code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>PlantCV</code> <code>Matplotlib</code> <code>uv</code></td>
   </tr>
   <tr></tr> <!-- empty row: keeps every visible row odd, so GitHub does not shade it -->
   <tr>
@@ -67,6 +67,19 @@
     <td width="50%" align="center"><code>Python</code> <code>NumPy</code> <code>pandas</code> <code>Matplotlib</code></td>
     <td width="50%" align="center"><code>K3s</code> <code>k3d</code> <code>Docker</code> <code>Argo CD</code> <code>GitLab</code> <code>Vagrant</code></td>
   </tr>
+  <tr></tr> <!-- empty row: keeps every visible row odd, so GitHub does not shade it -->
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center"><img src="assets/titles/Learn2Slither.svg" alt="🐍 Learn2Slither" height="34"/></h3>
+      <p align="center"><i>Reinforcement learning agent (Q-learning)</i></p>
+      <p align="center"><a href="https://github.com/cjsauvain/Learn2Slither"><img src="https://raw.githubusercontent.com/cjsauvain/Learn2Slither/main/gif/Learn2Slither.gif" alt="Learn2Slither agent playing" height="200"/></a></p>
+      A snake that learns to play with Q-learning, using only a 4-direction view from its head. Trained models can be exported and reloaded. <b>Best snake length: 58 on a 10×10 board.</b>
+    </td>
+  </tr>
+  <tr></tr> <!-- empty row: keeps every visible row odd, so GitHub does not shade it -->
+  <tr>
+    <td colspan="2" align="center"><code>Python</code> <code>Q-learning</code> <code>pygame</code> <code>uv</code></td>
+  </tr>
 </table>
 
 ### 📊 More machine learning
@@ -86,8 +99,12 @@
 <br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/PlantCV-2E7D32?style=flat-square" alt="PlantCV" />
+<img src="https://img.shields.io/badge/CNNs-6B7280?style=flat-square" alt="Convolutional neural networks" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
@@ -104,13 +121,6 @@
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-
-**Currently learning: computer vision** 🌱
-<br/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/PlantCV-2E7D32?style=flat-square" alt="PlantCV" />
-<img src="https://img.shields.io/badge/CNNs-6B7280?style=flat-square" alt="Convolutional neural networks" />
 
 ## Activity
 
